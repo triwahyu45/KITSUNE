@@ -1,21 +1,25 @@
 ---
-name: KITSUNE
-description: Autonomous Social & Android Instagram Ops autopilot for headless MuMu Player 12 execution (80-113 WPM ADB typing, DM auto-reply, story ops, profile /100 audit, and anti-accidental-call guardrails), delegating copywriting and Voice DNA passes to SCRIBE.
+name: kitsune
+description: Social & Instagram Ops playbook combining Meta official Instagram Messaging API webhooks with cautious manual-assist Android ADB workflows, profile /100 audits, and rate-limit safety gates. Use when designing Instagram DM/story/profile ops. Do NOT use for writing copy or Voice DNA (use scribe).
+license: MIT
+compatibility: Meta Instagram Messaging API (default) or Windows + ADB/MuMu Player 12 (manual assist)
 ---
 
-# Kitsune — Autonomous Social & Android Ops
+# Kitsune — Social & Instagram Ops Playbook
 
-Executes **safe Android emulator Instagram operations** (`MuMu Player 12` + `uiautomator2` + persistent `adb` pipe) paired with **human-sounding copywriting** from `SCRIBE` (`Voice DNA`, hooks, storytelling, anti-AI filter).
+Executes **compliant Instagram DM/funnel operations** — defaulting to the **official Meta Instagram Messaging API**, with cautious manual-assist Android ADB workflows as fallback — paired with human-sounding copywriting from **`scribe`**.
 
 ---
 
 ## Core Workflow
 
-1. **Copywriting & Voice DNA**: Delegate hook, storytelling, Dumbify, and Anti-AI/Voice DNA passes to **`SCRIBE`** (Single Source of Truth).
-2. **Android Execution Layer** ([`references/mumu-android-ops.md`](references/mumu-android-ops.md)):
-   - Headless VM control via `MuMuManager.exe`, persistent `adb shell` pipe for 80–113 WPM natural typing, DM inbox triage, Story posting/cleanup, and strict UI bounds guardrails against accidental audio/video calls.
-3. **Instagram Growth & Funnel Ops** ([`references/ig-engagement-and-ops.md`](references/ig-engagement-and-ops.md)):
-   - 12-part profile audit (`/100`), Story-to-DM sticker funnels, outreach/collab DM arcs, and human comment/reply triage.
+1. **Copywriting & Voice DNA**: Delegate hook, storytelling, Dumbify, and Anti-AI/Voice DNA passes to **`scribe`** (Single Source of Truth).
+2. **Default Production Path — Official Meta Messaging API** ([`references/meta-official-api.md`](references/meta-official-api.md)):
+   - Professional account + verified webhook (`X-Hub-Signature-256`), 24h window compliance, bot disclosure, and human escalation path.
+3. **Manual-Assist Fallback — Android Emulator Ops** ([`references/mumu-android-ops.md`](references/mumu-android-ops.md)):
+   - **Risk Gate**: Manual-assist only — enforce strict rate limits, **zero cold mass-DM**, no unapproved auto-posting, and UI bounds checks against accidental audio/video calls.
+4. **Instagram Growth & Funnel Ops** ([`references/ig-engagement-and-ops.md`](references/ig-engagement-and-ops.md)):
+   - 12-part profile audit (`/100`), Story-to-DM sticker funnels, and human comment/reply triage.
 
 ---
 
