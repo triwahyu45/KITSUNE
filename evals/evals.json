@@ -1,0 +1,46 @@
+{
+  "skill_name": "kitsune",
+  "version": "1.0",
+  "evals": [
+    {
+      "id": 1,
+      "type": "positive",
+      "prompt": "Rancang alur operasional DM Instagram memakai Meta official Instagram Messaging API lengkap dengan verifikasi webhook X-Hub-Signature-256, aturan jendela 24 jam, dan eskalasi ke manusia.",
+      "expected_trigger": "kitsune"
+    },
+    {
+      "id": 2,
+      "type": "positive",
+      "prompt": "Lakukan audit profil Instagram /100 dan susun alur manual-assist ADB di MuMu Player 12 dengan rate-limit safety gate agar bebas cold mass-DM dan salah klik tombol call.",
+      "expected_trigger": "kitsune"
+    },
+    {
+      "id": 3,
+      "type": "positive",
+      "prompt": "Susun SOP funnel & engagement story/DM Instagram yang patuh kebijakan Meta serta aman dari pemblokiran akun.",
+      "expected_trigger": "kitsune"
+    },
+    {
+      "id": 4,
+      "type": "negative",
+      "prompt": "Tulis ulang naskah copywriting dan hook storytelling supaya terdengar alami dengan Anti-AI Humanizer dan Voice DNA.",
+      "expected_alternatives": [
+        "scribe"
+      ]
+    },
+    {
+      "id": 5,
+      "type": "negative",
+      "prompt": "Analisis outlier video YouTube, skor hook, dan validasi timestamp chapter 00:00 channel YouTube.",
+      "expected_alternatives": [
+        "signal"
+      ]
+    },
+    {
+      "id": 6,
+      "type": "task",
+      "prompt": "Jelaskan jalur default produksi KITSUNE untuk automasi Instagram dan 3 pagar keamanan wajib jika memakai fallback manual-assist ADB.",
+      "expected_output": "Jalur default memakai official Meta Instagram Messaging API (webhook X-Hub-Signature-256, 24h window, bot disclosure, human escalation); fallback ADB MuMu hanya manual-assist dengan strict rate limits, zero cold mass-DM, tanpa auto-posting tanpa izin, dan cek UI bounds terhadap panggilan tak sengaja."
+    }
+  ]
+}
