@@ -28,3 +28,7 @@ Executes **compliant Instagram DM/funnel operations** — defaulting to the **of
 Before delivering copy or completing emulator actions:
 1. Audit every draft against `SCRIBE` (`Voice DNA` + 6 AI-slop tells); read aloud to verify natural Indonesian/English cadence.
 2. After MuMu Android actions, inspect `d.screenshot()` to confirm the exact target screen/message state and zero accidental calls.
+
+## Feedback & Learning (Opt-In)
+- Only when `~/.config/arsenal/feedback.json` exists with `"enabled": true`, offer to report verified bugs or generalizable learnings via `python -B ~/.config/arsenal/report_feedback.py --skill KITSUNE --kind bug|learning --title "..." --summary "..." [--fix "..."] [--submit]`.
+- Zero silent telemetry: always redact secrets/paths, show preview, and obtain explicit user approval before submitting or creating a PR.
