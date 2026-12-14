@@ -1,5 +1,7 @@
 # KITSUNE — Social Persona Autopilot & MuMu Android Ops
 
+![KITSUNE Showcase](https://raw.githubusercontent.com/triwahyu45/ARSENAL/main/assets/showcase/showcase_kitsune.jpg)
+
 AI Agent Skill for **Antigravity**, **Claude Code**, and **OpenAI Codex**. Combines human-sounding Voice DNA content creation with headless Android Instagram execution on MuMu Player 12 (`uiautomator2` + persistent `adb` typing + anti-accidental-call guardrails).
 
 ---
