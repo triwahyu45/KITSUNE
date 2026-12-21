@@ -41,3 +41,7 @@ git clone https://github.com/triwahyu45/KITSUNE.git ~/.claude/skills/KITSUNE
 ## When to Trigger / Search Keywords
 
 `kitsune`, `instagram autopilot`, `mumu player`, `adb typing`, `dm auto-reply`, `story ops`, `social persona`
+
+## Optional support
+
+ARSENAL skills are free and open source under the MIT License. If you'd like to support maintenance, use [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).

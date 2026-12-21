@@ -30,6 +30,8 @@ Before delivering copy or completing emulator actions:
 2. After MuMu Android actions, inspect `d.screenshot()` to confirm the exact target screen/message state and zero accidental calls.
 3. Check profile and caption limits offline with [ig_profile_lint.py](scripts/ig_profile_lint.py): `python -B scripts/ig_profile_lint.py profile.json --strict --json`.
 
+Optional support: [Trakteer](https://trakteer.id/triwahyu45) or [Saweria](https://saweria.co/triwahyu45).
+
 ## Updates & Feedback (Optional)
 
 - **Weekly update check (read-only):** At most every 7 days, if `~/.config/arsenal/check_updates.py` exists, run `python -B ~/.config/arsenal/check_updates.py --quiet` (zero telemetry, never auto-overwrites; disable with `--disable`).
