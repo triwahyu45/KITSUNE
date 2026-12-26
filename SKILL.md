@@ -12,6 +12,7 @@ Executes **compliant Instagram DM/funnel operations** — defaulting to the **of
 ---
 
 ## Core Workflow
+- **Golden Starter**: [`templates/ig_webhook_reply.py`](templates/ig_webhook_reply.py) (official Meta webhook HMAC + reply starter).
 
 1. **Copywriting & Voice DNA**: Delegate hook, storytelling, Dumbify, and Anti-AI/Voice DNA passes to **`scribe`** (Single Source of Truth).
 2. **Default Production Path — Official Meta Messaging API** ([`references/meta-official-api.md`](references/meta-official-api.md)):
@@ -22,6 +23,18 @@ Executes **compliant Instagram DM/funnel operations** — defaulting to the **of
    - 12-part profile audit (`/100`), Story-to-DM sticker funnels, and human comment/reply triage.
 
 ---
+
+## Top Pitfalls
+
+- **Cold mass-DM / unapproved auto-posting:** Violates Meta policy and risks account restriction.
+- **Skipping `X-Hub-Signature-256` verification:** Always validate webhook signatures on raw bytes.
+- **Writing generic AI captions inside `kitsune`:** Delegate voice and anti-slop polish to `scribe`.
+- **Unchecked emulator taps:** Verify screen bounds with `d.screenshot()` to avoid accidental calls.
+
+## Example Prompt → Output
+
+- *Prompt:* "Audit my IG profile JSON and draft a compliant Story-to-DM webhook reply."
+- *Output:* `python -B scripts/ig_profile_lint.py profile.json --strict --json` score + patched `ig_webhook_reply.py` handler with signature check and 24h window guard.
 
 ## Mandatory Self-Audit & Revise-Before-Delivery Gate
 
