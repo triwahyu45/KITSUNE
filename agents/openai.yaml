@@ -1,0 +1,4 @@
+interface:
+  display_name: "KITSUNE"
+  short_description: "Audit Instagram profiles, captions, and messaging workflows."
+  brand_color: "#EC4899"
