@@ -32,3 +32,14 @@ Run 3–5 frame Story arcs instead of random one-off reposts:
 - **Comment & Reply Triage**:
   - **Inbound Comments on Own Posts**: Prioritize leads/questions > thoughtful peers > constructive critics; convert high-intent commenters to DM naturally without spammy links.
   - **Outbound Engagement Comments**: Write specific, opinionated 1–2 sentence reactions to the post's core point — never generic *"Great post! 🔥"* bot filler.
+
+---
+
+## 4. Headless Multi-Platform Upload & Meta Threads Ops (Playwright)
+
+- **Headless-First Default:** Run Playwright uploads (`TikTok`, `IG Reels`, `Threads`) **headless** by default so no Chrome window interrupts the user. Only ask before switching to `--headed` for platforms that explicitly reject headless login fingerprints (e.g., Google/YouTube Studio `blocked_login`).
+- **Meta Threads Composer & Live Verification (`threads.com`):**
+  - Open the composer with `page.get_by_text("New thread", exact=False).first` or `page.get_by_text("What's new?", exact=False).first` (Threads renders the pill/prompt as non-button elements — strict `button:has-text(...)` misses it).
+  - Attach MP4 via `input[type="file"]` inside `div[role="dialog"]`, insert UTF-8 caption with `keyboard.insert_text` (`--caption-file` on Windows PowerShell 5.1 to preserve quotes/emojis), wait for `<video>` preview before clicking `Post`.
+  - **Never treat a spinning `"Posting..."` toast as confirmed live:** Navigate headlessly to `https://www.threads.com/@<handle>` and verify the caption text appears on the profile before reporting `LIVE`.
+- **Clean Short-Form Caption Format:** Always confirm caption before publishing. Preserve the user's exact voice and chosen emoji, avoid unrequested extra taglines, leave **1 blank line** above the hashtag block, and cap at **`<= 5` relevant hashtags**.
